@@ -1,5 +1,9 @@
 # Definiranje modela praćenja kolegija
 
-| Identifikator |Z1                            |
------------------------------------------------
-| Zahtjev       |                              |
+|Identifikator|Z1|
+| ------------- | ------------- |
+|Zahtjev |Sustav će omogućiti definiranje modela praćenja kolegija|
+|Obrazloženje| Potrebno je omogućiti nastavnicima definiranje modela praćenja| 
+|Način provjere ||
+|Prioritet [1-5]||
+|Izvor/Porijeklo ||
